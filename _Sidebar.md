@@ -1,0 +1,11 @@
+# Table of Contents
+[About the Wiki](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/About-the-Wiki)
+[Modding Tools](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Modding-Tools)
+[Creating a Mod](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Creating-a-Mod)
+[File Structure](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/File-Structure)
+[Exporting/editing .json format](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Exporting-editing-.json-format)
+[Editing textures](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Textures)
+[Editing audio](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Audio)
+[Editing blueprint files](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Blueprint-Files)
+[Editing Event Scripts](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Event-Scripts)
+[Other Resources](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Other-Resources)
