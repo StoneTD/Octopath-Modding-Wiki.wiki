@@ -9,3 +9,5 @@
 6.	Editing textures
 7.	Editing audio
 8.	Editing blueprint files
+9.      Editing Event Scripts
+10.     Other Resources
