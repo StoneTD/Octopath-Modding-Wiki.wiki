@@ -1,1 +1,1 @@
-WIP
+[Octopath modding Discord Server](https://discord.gg/t43Kbrp)
