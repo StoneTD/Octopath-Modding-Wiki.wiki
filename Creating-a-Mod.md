@@ -26,7 +26,7 @@ This will export the selected file(s) as two linked files, a .uasset file, and a
 
 &emsp; `Save Texture`
 
-This will export any embedded image files (usually .png format) for editing externally. If you want to edit and re-inject textures back into their uasset files, you will need to use a program like [UE4-DDS-Tools](Modding-Tools) to do this.
+This will export any embedded image files (usually .png format) for editing externally. If you want to edit and re-inject textures back into their uasset files, you will need to use a program like [UE4-DDS-Tools](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Modding-Tools) to do this.
 That's about it for FModel for now. By this point, you should have at least one uasset file that you want to modify, so for that we'll need UAssetGUI, discussed next, or JeffVi's UAssetAPP.
 # UAssetGUI
 [Download Here](www.github.com/atenfyr/UassetGUI/releases)
