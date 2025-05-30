@@ -1,5 +1,3 @@
-WIP
-
 FIELD | DESCRIPTION
 --- | ---
 ID | The unique identifier of this entry. It MUST be different from every other ID in the file.
