@@ -50,8 +50,8 @@ AbilitySEDelay | Adds a delay timer to the execution of ability sound effects de
 TextInfoLabel | Unknown.
 BribeGuard | Prevents the use of Bribe (aka. negotiate schedule).
 BribeMoney | The money cost of using Bribe.
-RevealShieldPoint | Unknown, possibly obsolete.
-RevealEnemyAI | Unknown, possibly obsolete.
+RevealShieldPoint | Shield point value for Coerce battles.
+RevealEnemyAI |  The AI script used in Coerce battles.
 DismantlingLabel | Grants the corresponding effect in DismantlingData to any unit that uses the DismantlingCommand (used in Cleaving Blow).
 WarpOffset | Unknown. Setting to 0, -100, 0 is fine.
 LegendTameMonster | Set to TRUE for Ochette's legendary beast enemies (eg. Tera, Glacis).
