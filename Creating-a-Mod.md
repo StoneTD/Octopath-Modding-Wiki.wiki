@@ -1,6 +1,6 @@
 In this section, you will find a detailed breakdown of how to create a mod. Each heading in the process covers the installation and use of a modding tool.
 # FModel
-[Download Here](www.fmodel.app)
+[Download Here](https://fmodel.app/)
 
 Probably the first program you will use, FModel is an efficient and stable tool for browsing the game files. It has a very fast search function, and can export uasset files, which is the main type of file we will be modding. These contain the databases, sounds, and textures (images) used in-game. It can also view and extract umap files, which are files that arrange and define 3d environmental assets such as trees, lighting effects, camera bounds, and transition zones.
 ## How to install and set up FModel
@@ -29,7 +29,7 @@ This will export the selected file(s) as two linked files, a .uasset file, and a
 This will export any embedded image files (usually .png format) for editing externally. If you want to edit and re-inject textures back into their uasset files, you will need to use a program like [UE4-DDS-Tools](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Modding-Tools) to do this.
 That's about it for FModel for now. By this point, you should have at least one uasset file that you want to modify, so for that we'll need UAssetGUI, discussed next, or JeffVi's UAssetAPP.
 # UAssetGUI
-[Download Here](www.github.com/atenfyr/UassetGUI/releases)
+[Download Here](https://github.com/atenfyr/UassetGUI/releases)
 
 Depending on the type of mod you are making, this will likely be your most frequently used tool. It can open `.uasset` and `.umap` files, and directly edit both. Since the release of 1.03, it also has an option to disable "pretty bytecode", which enables the direct editing of bytecode in blueprint files. This is more advanced modding though, and will be discussed later. For now, be aware there are multiple types of uasset files. Some are databases with various moddable values, some define the use of texture files, some contain directions for a music cue sheet, and some are BP (blueprint) files, which contain sets of instructions for the engine, and are much more challenging to modify accurately. For now, we'll be looking at database files, which are often contained within folders named "Database" in the file structure.
 ## How to install and set up UAssetGUI
@@ -49,7 +49,7 @@ This file contains all the data pertaining to jobs. If you expand the structure 
 You will see each of the entries in the database. If you click on `eMERCHANT (16)`, you'll see on the right-hand panel all of the fields in that section, and the values assigned to those fields. This is where you can edit things. It's also possible to edit the names of the sections like `eMERCHANT` and `eGUEST_JOB_000`, by clicking on Table Info and changing the names, but be aware this will cause any reference to the old name to no longer work properly. It can be a useful thing to do in larger and more complex mods, to keep track of and reference data more easily, but for now we'll leave it alone. <br/>
 To understand what each field does in the right-side panel, you can check the [File Structure](File Structure) section of the wiki, where many of the files are explained in greater depth. For now, assuming you have made the changes you want to make, it's time to look at another tool.
 ## UnrealPakTool
-[Download Here](www.github.com/allcoolthingsatoneplace/UnrealPakTool/releases)
+[Download Here](https://github.com/allcoolthingsatoneplace/UnrealPakTool/releases)
 
 If you extract the contents of this program into your Output folder created by FModel, it will make the process of "packaging" your mod very easy. Once you've modded all the files you want to change, navigate to the Output folder of FModel, and you'll notice a folder there called `Octopath_Traveler2`, which contains the file structure of your modded uasset and uexp files.
 ## How to package a mod
