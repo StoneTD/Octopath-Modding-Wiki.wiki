@@ -2,7 +2,7 @@
 ### [Home](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/About-the-Wiki)
 ### [Modding Tools](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Modding-Tools)
 ### [Creating a Mod](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Creating-a-Mod)
-### Moddable Files
+### [File Types](https://www.youtube.com/watch?v=dQw4w9WgXcQ&pp=ygUXbmV2ZXIgZ29ubmEgZ2l2ZSB5b3UgdXA%3D)
 ### &emsp; [Databases](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/File-Structure)
 ### &emsp; [Event Scripts](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Event-Scripts)
 ### &emsp; [Sprites and Textures](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Sprites-and-Textures)
