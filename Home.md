@@ -1,13 +1,1 @@
-# A Guide To Modding Octopath Traveler 2
-
-## Table of Contents
-1. [About the Wiki](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/About-the-Wiki)
-2. [Modding Tools](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Modding-Tools)
-3. [Creating a Mod](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Creating-a-Mod)
-4. [File Structure](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/File-Structure)
-5. [Exporting/editing .json format](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Exporting-editing-.json-format)
-6. [Editing textures](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Textures)
-7. [Editing audio](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Audio)
-8. [Editing blueprint files](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Blueprint-Files)
-9. [Editing Event Scripts](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Event-Scripts)
-10. [Other Resources](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Other-Resources)
+This wiki is intended for anyone interested in creating mods for Octopath Traveler 2. It is written from the perspective of having created mods for the Steam PC version of the game, and as such does not provide any support or direction for modding other versions of the game, though it is likely that much of what is provided here is transferable to other versions. If anyone wants to add information about modding other versions of the game, feel free to contact Hope (HopefulTarnished) through the discord link provided [here](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Other-Resources).
