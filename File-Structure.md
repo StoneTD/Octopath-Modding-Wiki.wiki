@@ -27,7 +27,7 @@ Character > Database | Purpose
 CharacterGrow | Defines EXP requirements and attribute growth by level.
 CharacterResourceDB | Contains sprite data/soundFX referencing for all players/NPCs/enemies/animals etc.
 CharactersAction | Defines sprite flipbook sequences (animations).
-EnemyDB | Contains the battle data for enemies.
+[EnemyDB](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Enemy-DB-Structure) | Contains the battle data for enemies.
 JobData | Defines several aspects of Jobs, including skills and JP costs.
 NPCBattleData | Defines parameters for battle-based path actions (challenge, provoke etc).<br/> Note that NPC attributes and rewards are defined in EnemyDB, not here.
 NPCData | Contains data about specific NPCs, including path actions, sprites, and names.
