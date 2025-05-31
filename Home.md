@@ -1,1 +1,3 @@
+# About this Wiki
+
 This wiki is intended for anyone interested in creating mods for Octopath Traveler 2. It is written from the perspective of having created mods for the Steam PC version of the game, and as such does not provide any support or direction for modding other versions of the game, though it is likely that much of what is provided here is transferable to other versions. If anyone wants to add information about modding other versions of the game, feel free to contact Hope (HopefulTarnished) through the discord link provided [here](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Other-Resources).
