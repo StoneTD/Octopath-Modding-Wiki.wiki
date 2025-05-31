@@ -5,14 +5,10 @@
 ### [Moddable Files](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/File-Structure)
 
 &emsp; **Databases** <br/>
-&emsp; **Event Scripts** <br/>
-&emsp; **Sprites and Textures** <br/>
-&emsp; **Audio** <br/>
-&emsp; **Blueprints** <br/>
+&emsp; **[Event Scripts](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Event-Scripts)** <br/>
+&emsp; **[Sprites and Textures](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Textures)** <br/>
+&emsp; **[Audio](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Audio)** <br/>
+&emsp; **[Blueprints](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Blueprint-Files)** <br/>
 
-### [Exporting/editing .json format](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Exporting-editing-.json-format) 
-### [Editing textures](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Textures)
-### [Editing audio](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Audio)
-### [Editing blueprint files](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Blueprint-Files)
-### [Editing Event Scripts](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Editing-Event-Scripts)
+### [Using .json format](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Exporting-editing-.json-format) 
 ### [Other Resources](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/Other-Resources)
