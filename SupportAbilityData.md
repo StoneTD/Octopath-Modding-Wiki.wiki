@@ -10,7 +10,7 @@
 | InvocationValue | The amount (often percentage) of the support ailment effect applied / chance to proc.
 | AdditionalInvocationValue00 | A second invocation value used for support ailments that have multiple values.
 | AdditionalInvocationValue01 | A third invocation value used for support ailments that have multiple values.
-| AdditionalInvocationValue02 | A third invocation value used for support ailments that have multiple values.
+| AdditionalInvocationValue02 | A fourth invocation value used for support ailments that have multiple values.
 | ExecAbilityLabel | Sometimes obsolete, the entry in AbilityData or elsewhere that is called when the support ability procs.
 
 <br/>			
