@@ -1,6 +1,7 @@
 ## SupportAbilityData.uasset				
 				
 | FIELD |DESCRIPTION |
+| --- | --- |
 | ID | The unique identifier of the entry, must be different from all the others in this file. |
 | SupportAbilityID | The unique identifier of the support ability, must be different from all the others. |
 | DisplayName | Calls an entry from `GameTextEN.uasset` whenever the support ability name is displayed. |
