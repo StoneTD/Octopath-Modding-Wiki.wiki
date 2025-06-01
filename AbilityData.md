@@ -4,10 +4,10 @@
 | --- | --- |
 | ID | A number the engine uses to reference this entry, it MUST be different to all other entries in the current file. |
 | AbilityID | Unknown, but it's often the unique ID number multiplied by 10. |
-| DisplayName | A text name of the ability which is found in `GameTextXX.uasset`. |
-| Detail | A text description of the ability which is found in `GameTextXX.uasset`. |
+| DisplayName | A text name of the ability which is found in `GameTextEN.uasset`. |
+| Detail | A text description of the ability which is found in `GameTextEN.uasset`. |
 | CommandActor | References the asset which tells the engine how to make use of the data presented here. The assets referenced are found in `Octopath_Traveler2/Content/Battle/BP/BattleAction` |
-| AbilityType | The type of ability, can be: OTHER, PHYSICS, TAME_MONSTER, MAGIC, DEBUFF, BUFF, REVIVE, HP_RECOVERY, MP_RECOVERY, REVIVE_RECOVERY, STEAL_MONEY, BRIBE, SCATTER, STEAL_ITEM, SUMMON. It's unknown if this actually has any effect. |
+| AbilityType | The type of ability, can be: `OTHER`, `PHYSICS`, `TAME_MONSTER`, `MAGIC`, `DEBUFF`, `BUFF`, `REVIVE`, `HP_RECOVERY`, `MP_RECOVERY`, `REVIVE_RECOVERY`, `STEAL_MONEY`, `BRIBE`, `SCATTER`, `STEAL_ITEM`, `SUMMON`. It's unknown if this actually has any effect. |
 | AbilityUseType | Usually `BATTLE_ONLY`, but can be `ALWAYS` if it is castable from the main menu, like Heal Wounds for example. |
 | AlwaysDisable | TRUE will make the ability unusable, as divine skills are when they are not boosted. |
 | Attribute | For an element-based attack, this can be set to `FIRE`, `ICE`, `THUNDER`, `WIND`, `LIGHT`, or `DARK`. Doing so will produce an element icon in the skill menu, and cause `MAGIC_DAMAGE` to be of that type by default. It is still possible to override this with a specific type, eg. `MAGIC_DAMAGE_THUNDER`. |
