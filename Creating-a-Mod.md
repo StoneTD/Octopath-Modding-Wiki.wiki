@@ -48,7 +48,7 @@ This file contains all the data pertaining to jobs. If you expand the structure 
 
 You will see each of the entries in the database. If you click on `eMERCHANT (16)`, you'll see on the right-hand panel all of the fields in that section, and the values assigned to those fields. This is where you can edit things. It's also possible to edit the names of the sections like `eMERCHANT` and `eGUEST_JOB_000`, by clicking on Table Info and changing the names, but be aware this will cause any reference to the old name to no longer work properly. It can be a useful thing to do in larger and more complex mods, to keep track of and reference data more easily, but for now we'll leave it alone. <br/>
 To understand what each field does in the right-side panel, you can check the [File Structure](File Structure) section of the wiki, where many of the files are explained in greater depth. For now, assuming you have made the changes you want to make, it's time to look at another tool.
-### UnrealPakTool
+## UnrealPakTool
 [Download Here](https://github.com/allcoolthingsatoneplace/UnrealPakTool/releases)
 
 If you extract the contents of this program into your Output folder created by FModel, it will make the process of "packaging" your mod very easy. Once you've modded all the files you want to change, navigate to the Output folder of FModel, and you'll notice a folder there called `Octopath_Traveler2`, which contains the file structure of your modded uasset and uexp files.
@@ -66,6 +66,7 @@ Now you have your pak file, you'll need to put it into the game's paks folder, f
 Now when you load the game, your mod will be in effect! To distribute it on nexusmods, you'll need to compress it into a .rar file, using WinRAR.
 
 ## UAssetAPP
+[Download Here](https://github.com/JeffVi/UAssetAPP/releases)
 An alternative to UAssetGUI when editing `.uasset` files, is UAssetAPP by JeffVi. The number of files it can view and edit is limited, but it still has uses and specific advantages in certain situations. Be aware that when using this app you will need to "update" each page mnually before navigating away from it, as well as saving the file when you have finished making edits. Below, we will discuss the pros and cons of using UAssetAPP for each of the files it can edit. 
 ### AbilityData.uasset
 While it looks really useful for editing this file, and it can be useful for purposes of familiarisation with the various fields and what can be entered into them, I would recommend using UAssetGUI as it is both faster and more versatile when making lots of edits. Most noticeably, the GUI for updating ailments can be quite clunky and laborious to use, where in UAssetGUI you can open multiple ailment sections and edit them in a more streamlined fashion.
