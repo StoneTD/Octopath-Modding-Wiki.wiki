@@ -1,6 +1,6 @@
-## AbilitySetData.uasset
-
 This file contains all the abilities that can be selected in the command menu (battle menu). It's function is to handle boost levels, and which abilities are displayed in the menu. Most of the skills have 4 abilities from `AbilitySetData` nested within them, 1 for every boost level possible. There are also values that control how information is displayed in the UI, and controls for the diseases used by Advanced Magic and Alephan's Wisdom. These ability set replacers can be used creatively, for example in Arena Battle Mode, they are granted by activating latent powers, and unlock better skills.
+
+## AbilitySetData.uasset
 
 | FIELD | DESCRIPTION |
 | --- | --- |
