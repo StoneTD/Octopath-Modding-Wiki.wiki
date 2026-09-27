@@ -1,5 +1,6 @@
 Field | Description
 -- | --
+ID | n/a
 LevelKind | The map type.
 AreaID | The region/biome.
 TownLabel | The town id (only for town locations).
