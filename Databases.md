@@ -48,6 +48,9 @@ Databases deal with various values and references to other databases, and are al
 | [EventList](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/EventList) | Each event script requires a corresponding entry in this database in order to work. The entries here also define various extra instructions relating to the event scripts. |
 | [EventSoundDB](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/EventSoundDB) | Defines which BGM will play during certain main story or extra events. Regular BGM plays according to the Level. |
 |   |   |
+| | **Octopath_Traveler2 > Content > Event > json** |
+| [Event Scripts](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/EventScripts) | Multiple files within this directory handle event scripts and use the same fields within their database.
+|   |   |
 | | **Octopath_Traveler2 > Content > ExtraJobEvent > InventorEvent** |
 | [InventorInvention<br/>QuestDB](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/InventorInventionQuestDB) | Defines the requirements and rewards for Arkar's inventor quests. This is only a database, much of the coding for this is in Event Scripts. |
 |   |   |
