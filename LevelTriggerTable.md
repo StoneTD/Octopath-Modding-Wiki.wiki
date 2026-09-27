@@ -1,5 +1,6 @@
 Field | Description
 -- | --
+ID | n/a
 NextMapName | The destination map of the current map transition trigger.
 NextLevelTriggerID | The zone on the destination map where the player will appear (usually the same one that takes the player to this trigger zone). Note that the zone number is the final number in the entry names in this file.
 MapInCharaDir | The direction the player will be facing when they arrive in the destination map.
