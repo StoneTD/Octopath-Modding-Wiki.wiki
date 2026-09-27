@@ -1,5 +1,6 @@
 Field | Description
 -- | --
+ID | n/a
 TownLabel | Label used for the current town, should always be the same as the entry name.
 TownName | GameText lookup to display the in-game text for this town. Should always be the same as the entry name.
 ConnectionInit | n/a
