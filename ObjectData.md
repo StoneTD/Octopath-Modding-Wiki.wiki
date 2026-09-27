@@ -1,5 +1,6 @@
 Field | Description
 -- | --
+ID | n/a
 ObjectType | Defines the appearance of the object.
 ObjResLabel | Defines a resource that gives the object a non-standard appearance.
 IsCollision | Prevents characters from moving through the object.
