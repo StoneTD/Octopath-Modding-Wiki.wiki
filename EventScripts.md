@@ -1,4 +1,6 @@
-Field | Description
+Events are sequences of commands that run. Examples include cutscenes, special dialogue, adding items, checking stats, etc.
+
+Fields | Description
 -- | --
 Cmd | The function that will be executed this line.
 target | The target of the current command. Can sometimes be used for other things.
