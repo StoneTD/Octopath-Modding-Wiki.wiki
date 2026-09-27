@@ -13,6 +13,9 @@ Databases deal with various values and references to other databases, and are al
 | [ProcessItemNum](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/ProcessItemNum) | Defines the number of items received when Ochette prepares captured monsters. These values are called from the field "ProcessNumID" in InvadeData. |
 | [SupportAbilityData](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/SupportAbilityData) | Defines some aspects of support abillities. |
 |   |   |
+| | **Octopath_Traveler2 > Content > Activity > Database** |
+| [ActivityTaskDB](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/ActivityTaskDB) | **TODO:** Make a description
+|   |   |
 | | **Octopath_Traveler2 > Content > Battle > Database** |
 | [BattleEncounterData](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/BattleEncounterData) | Contains groups of enemies, with different chances to encounter each group. These groups are called via EncountVolumeData. |
 | [BattlePlacementList](https://github.com/StoneTD/Octopath-Modding-Wiki/wiki/BattlePlacementList) | Defines positions for enemies in battle. Called via BattlePlacementType. |
